@@ -3,10 +3,10 @@ import { Reveal, SectionHeading } from "./shared";
 import { IMAGES } from "../data/content";
 
 const PROJECTS = [
-  { img: IMAGES.portfolio.salon, title: "Beautysalon Élan", tag: "Beauty & Wellness", desc: "Elegante website met online sfeer en boekingsfocus." },
-  { img: IMAGES.portfolio.kapper, title: "Barber & Co", tag: "Kapsalon", desc: "Stoere, moderne site die direct nieuwe klanten aantrekt." },
-  { img: IMAGES.portfolio.horeca, title: "Restaurant Nocturne", tag: "Horeca", desc: "Sfeervolle website met menu en reserveringen." },
-  { img: IMAGES.portfolio.corporate, title: "Meridian Consultancy", tag: "Zakelijk", desc: "Professionele bedrijfswebsite die vertrouwen uitstraalt." },
+  { img: IMAGES.portfolio.salon, tag: "Beauty & Wellness", desc: "Elegante website met online sfeer en boekingsfocus." },
+  { img: IMAGES.portfolio.kapper, tag: "Kapsalon", desc: "Stoere, moderne site die direct nieuwe klanten aantrekt." },
+  { img: IMAGES.portfolio.horeca, tag: "Horeca", desc: "Sfeervolle website met menu en reserveringen." },
+  { img: IMAGES.portfolio.corporate, tag: "Zakelijk", desc: "Professionele bedrijfswebsite die vertrouwen uitstraalt." },
 ];
 
 export const Portfolio = () => {
@@ -21,7 +21,7 @@ export const Portfolio = () => {
 
         <div className="mt-16 grid gap-6 sm:grid-cols-2">
           {PROJECTS.map((p, i) => (
-            <Reveal key={p.title} delay={i * 0.08}>
+            <Reveal key={p.tag} delay={i * 0.08}>
               <div
                 data-testid={`portfolio-card-${i}`}
                 className="group relative overflow-hidden rounded-2xl border border-[#334155] bg-[#1E293B] transition-all duration-500 hover:border-[#60A5FA]/60 hover:shadow-2xl hover:shadow-blue-950/40"
@@ -29,7 +29,7 @@ export const Portfolio = () => {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img
                     src={p.img}
-                    alt={p.title}
+                    alt={`Website voorbeeld — ${p.tag}`}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -40,8 +40,7 @@ export const Portfolio = () => {
                     <span className="text-xs font-semibold uppercase tracking-wider text-[#60A5FA]">
                       {p.tag}
                     </span>
-                    <h3 className="mt-1.5 text-xl font-semibold text-white">{p.title}</h3>
-                    <p className="mt-1 text-sm text-[#CBD5E1]">{p.desc}</p>
+                    <p className="mt-2 text-base text-[#CBD5E1]">{p.desc}</p>
                   </div>
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#334155] text-white transition-all duration-300 group-hover:bg-[#3B82F6] group-hover:border-[#3B82F6]">
                     <ArrowUpRight size={20} />

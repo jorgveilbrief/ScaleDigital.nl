@@ -22,7 +22,7 @@ export const About = () => {
                   src={IMAGES.about}
                   alt="Jorg Veilbrief — oprichter Scale Digital"
                   loading="lazy"
-                  className="w-full object-cover aspect-[4/5]"
+                  className="w-full object-cover object-top aspect-[4/5]"
                 />
                 <div className="absolute inset-x-4 bottom-4 glass rounded-2xl px-5 py-4">
                   <p className="text-lg font-semibold text-white">Jorg Veilbrief</p>

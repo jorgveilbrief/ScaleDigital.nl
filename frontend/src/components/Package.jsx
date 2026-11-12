@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Check, ArrowRight, KeyRound, Sparkles } from "lucide-react";
+import { Check, ArrowRight, KeyRound, Sparkles, ShoppingBag } from "lucide-react";
 import { Reveal, SectionHeading } from "./shared";
 
 const PACKAGES = [
@@ -49,6 +49,29 @@ const PACKAGES = [
     cta: "Plan een vrijblijvend gesprek",
     term: "Minimale looptijd 12 maanden, daarna maandelijks opzegbaar.",
     foot: "Ideaal als je nergens naar om wilt kijken.",
+  },
+  {
+    id: "webshop",
+    icon: ShoppingBag,
+    name: "Complete webshop",
+    highlight: false,
+    price: "€1.500",
+    unit: "eenmalig · excl. btw",
+    priceSecondary: "+ €75 per maand voor hosting & beheerpaneel",
+    tagline: "Een professionele webshop waarmee je direct online verkoopt — en zelf eenvoudig je producten beheert.",
+    features: [
+      "Volledige webshop op maat met premium uitstraling",
+      "Gebruiksvriendelijk beheerpaneel: zelf producten, prijzen en foto's toevoegen",
+      "Voorraad, categorieën en bestellingen overzichtelijk beheren",
+      "Veilige online betalingen via een betrouwbare koppeling",
+      "Volledig responsive — verkoopt op mobiel, tablet en desktop",
+      "SEO-vriendelijk zodat klanten jouw producten vinden",
+      "Hosting, domein, SSL en dagelijkse back-ups volledig geregeld",
+      "Persoonlijke uitleg zodat je direct zelf aan de slag kunt",
+    ],
+    cta: "Plan een vrijblijvend gesprek",
+    term: "€1.500 eenmalig voor de bouw, daarna €75 p/m. Hosting uitsluitend bij ons.",
+    foot: "Ideaal als je producten online wilt verkopen.",
   },
 ];
 
@@ -133,14 +156,14 @@ export const Package = () => {
   return (
     <section id="pakket" className="relative py-24 sm:py-32 bg-[#0F172A] overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[700px] rounded-full bg-[#3B82F6]/12 blur-[130px]" />
-      <div className="mx-auto max-w-5xl px-5 relative z-10">
+      <div className="mx-auto max-w-6xl px-5 relative z-10">
         <SectionHeading
           eyebrow="Websitepakketten"
-          title="Twee pakketten. Jij kiest wat bij je past."
-          subtitle="Betaal één keer en beheer alles zelf, of laat het volledig uit handen nemen. Beide volledig transparant — zonder verborgen kosten."
+          title="Kies het pakket dat bij je past."
+          subtitle="Van een eenvoudige website tot een complete webshop — altijd volledig transparant, zonder verborgen kosten."
         />
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-2 lg:items-stretch">
+        <div className="mt-16 grid gap-6 lg:grid-cols-3 lg:items-stretch">
           {PACKAGES.map((p, i) => (
             <Card key={p.id} p={p} delay={i * 0.1} />
           ))}

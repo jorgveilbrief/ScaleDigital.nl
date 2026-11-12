@@ -5,7 +5,6 @@ import { Services } from "@/components/Services";
 import { WhyUs } from "@/components/WhyUs";
 import { Package } from "@/components/Package";
 import { Ownership } from "@/components/Ownership";
-import { Portfolio } from "@/components/Portfolio";
 import { About } from "@/components/About";
 import { Reviews } from "@/components/Reviews";
 import { Process } from "@/components/Process";
@@ -22,7 +21,6 @@ function App() {
         <WhyUs />
         <Package />
         <Ownership />
-        <Portfolio />
         <About />
         <Reviews />
         <Process />

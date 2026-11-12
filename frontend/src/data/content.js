@@ -13,7 +13,6 @@ export const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "Diensten", href: "#diensten" },
   { label: "Websitepakket", href: "#pakket" },
-  { label: "Portfolio", href: "#portfolio" },
   { label: "Over mij", href: "#over-mij" },
   { label: "Contact", href: "#contact" },
 ];

@@ -10,6 +10,7 @@ const PACKAGES = [
     highlight: false,
     price: "€499",
     unit: "eenmalig · excl. btw",
+    priceSecondary: null,
     tagline: "De complete website — in één keer afgerekend en voor altijd 100% van jou.",
     features: [
       "Professioneel maatwerk ontwerp dat past bij jouw bedrijf",
@@ -22,6 +23,7 @@ const PACKAGES = [
       "Je host zelf bij TransIP: ± €10–€15 p/m, rechtstreeks aan TransIP",
     ],
     cta: "Plan een vrijblijvend gesprek",
+    term: "Eenmalig bedrag. Hosting betaal je rechtstreeks aan TransIP.",
     foot: "Ideaal als je volledige vrijheid en eigendom wilt.",
   },
   {
@@ -32,18 +34,20 @@ const PACKAGES = [
     badge: "Meest zorgeloos",
     price: "€100",
     unit: "per maand · excl. btw",
-    tagline: "Wij regelen alles van A tot Z. Jij focust op ondernemen.",
+    priceSecondary: "of €1.000 per jaar — je krijgt 2 maanden cadeau",
+    tagline: "Wij regelen alles van A tot Z. Jij focust op ondernemen, wij op je website.",
     features: [
-      "Professionele website volledig op maat",
-      "Hosting én domein volledig geregeld — niets zelf te doen",
-      "Onbeperkte aanpassingen en doorontwikkeling",
+      "Jouw website volledig op maat — géén opstartkosten",
+      "Hosting, domein en SSL volledig geregeld",
+      "Onbeperkt aanpassingen en nieuwe content wanneer je wilt",
       "Volledig onderhoud, updates en beveiliging",
-      "Dagelijkse back-ups en SSL-certificaat inbegrepen",
-      "24/7 service en persoonlijk klantcontact",
+      "Dagelijkse back-ups — je raakt nooit iets kwijt",
+      "24/7 bereikbaar met een vast persoonlijk aanspreekpunt",
       "Altijd een snelle, veilige en actuele website",
-      "Geen hoge opstartkosten — direct van start",
+      "Wij lossen problemen op vóór jij er last van hebt",
     ],
     cta: "Plan een vrijblijvend gesprek",
+    term: "Minimale looptijd 12 maanden, daarna maandelijks opzegbaar.",
     foot: "Ideaal als je nergens naar om wilt kijken.",
   },
 ];
@@ -77,6 +81,11 @@ const Card = ({ p, delay }) => {
           <span className="text-4xl font-bold text-white sm:text-5xl">{p.price}</span>
           <span className="pb-1.5 text-sm text-[#CBD5E1]">{p.unit}</span>
         </div>
+        {p.priceSecondary && (
+          <p className="mt-2 inline-flex w-fit items-center rounded-full bg-[#3B82F6]/15 px-3 py-1 text-xs font-medium text-[#60A5FA]">
+            {p.priceSecondary}
+          </p>
+        )}
         <p className="mt-4 text-[#CBD5E1] leading-relaxed">{p.tagline}</p>
 
         <ul className="mt-7 space-y-3.5">
@@ -112,7 +121,8 @@ const Card = ({ p, delay }) => {
             {p.cta}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
           </a>
-          <p className="mt-4 text-center text-xs text-[#CBD5E1]/70">{p.foot}</p>
+          <p className="mt-4 text-center text-xs text-[#CBD5E1]/60">{p.term}</p>
+          <p className="mt-1 text-center text-xs font-medium text-[#CBD5E1]/80">{p.foot}</p>
         </div>
       </div>
     </Reveal>

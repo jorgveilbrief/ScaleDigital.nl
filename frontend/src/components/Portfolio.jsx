@@ -14,9 +14,9 @@ export const Portfolio = () => {
     <section id="portfolio" className="relative py-24 sm:py-32 bg-[#0F172A]">
       <div className="mx-auto max-w-7xl px-5">
         <SectionHeading
-          eyebrow="Portfolio"
-          title="Een greep uit ons werk"
-          subtitle="Premium websites, ontworpen om te overtuigen en te converteren."
+          eyebrow="Voorbeelddesigns"
+          title="Een indruk van wat ik voor je maak"
+          subtitle="Voorbeeldconcepten voor verschillende branches. Jouw website wordt volledig op maat ontworpen, afgestemd op jouw bedrijf en doelgroep."
         />
 
         <div className="mt-16 grid gap-6 sm:grid-cols-2">
@@ -29,8 +29,10 @@ export const Portfolio = () => {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img
                     src={p.img}
-                    alt={`Website voorbeeld — ${p.tag}`}
+                    alt={`Voorbeelddesign — ${p.tag}`}
                     loading="lazy"
+                    width="900"
+                    height="900"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#020817] via-[#020817]/20 to-transparent opacity-80" />

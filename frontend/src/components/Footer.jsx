@@ -1,11 +1,5 @@
-import { Linkedin, Instagram, Facebook, Mail } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { NAV_LINKS, CONTACT } from "../data/content";
-
-const SOCIALS = [
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Facebook, href: "#", label: "Facebook" },
-];
 
 export const Footer = () => {
   return (
@@ -23,21 +17,15 @@ export const Footer = () => {
             </a>
             <p className="mt-5 max-w-sm text-[#CBD5E1] leading-relaxed">
               Wij bouwen websites die jouw bedrijf laten groeien. Moderne, snelle en
-              professionele websites voor ondernemers in Nederland en België.
+              professionele websites voor kappers, salons, horeca en lokale ondernemers in
+              Nederland en België.
             </p>
-            <div className="mt-6 flex gap-3">
-              {SOCIALS.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  aria-label={s.label}
-                  data-testid={`social-${s.label.toLowerCase()}`}
-                  className="grid h-10 w-10 place-items-center rounded-lg border border-[#334155] text-[#CBD5E1] transition-colors hover:border-[#60A5FA] hover:text-[#60A5FA]"
-                >
-                  <s.icon size={18} />
-                </a>
-              ))}
-            </div>
+            <a
+              href="#contact"
+              className="btn-primary mt-6 inline-flex rounded-xl px-5 py-2.5 text-sm font-semibold text-white"
+            >
+              Plan een vrijblijvend gesprek
+            </a>
           </div>
 
           <div>
@@ -61,9 +49,9 @@ export const Footer = () => {
                   <Mail size={16} /> {CONTACT.email}
                 </a>
               </li>
-              <li>{CONTACT.location}</li>
-              <li className="pt-2">{CONTACT.kvk}</li>
-              <li>{CONTACT.btw}</li>
+              <li className="flex items-center gap-2">
+                <MapPin size={16} /> {CONTACT.location}
+              </li>
             </ul>
           </div>
         </div>

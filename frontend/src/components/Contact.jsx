@@ -1,8 +1,27 @@
-import { Mail, MapPin, ArrowRight, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Mail, MapPin, ArrowRight, Sparkles, Copy, Check } from "lucide-react";
 import { Reveal } from "./shared";
 import { CONTACT } from "../data/content";
 
+const MAILTO = `mailto:${CONTACT.email}?subject=${encodeURIComponent(
+  "Vrijblijvend gesprek aanvragen — Scale Digital"
+)}&body=${encodeURIComponent(
+  "Hallo Jorg,\n\nIk ben geïnteresseerd in een nieuwe website. Mijn bedrijf:\nWat ik zoek:\n\nGroet,"
+)}`;
+
 export const Contact = () => {
+  const [copied, setCopied] = useState(false);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(CONTACT.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch (e) {
+      setCopied(false);
+    }
+  };
+
   return (
     <section id="contact" className="relative py-24 sm:py-32 bg-[#0F172A] overflow-hidden">
       <div className="absolute -top-20 left-1/2 -translate-x-1/2 h-[400px] w-[700px] rounded-full bg-[#3B82F6]/15 blur-[130px]" />
@@ -19,12 +38,12 @@ export const Contact = () => {
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-[#CBD5E1] leading-relaxed sm:text-lg">
               Vraag vrijblijvend informatie aan of plan een gesprek. Samen ontdekken we hoe een
-              premium website jouw onderneming verder brengt.
+              premium website jouw onderneming verder brengt. Ik reageer meestal binnen 24 uur.
             </p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
-                href={`mailto:${CONTACT.email}`}
+                href={MAILTO}
                 data-testid="contact-cta-email"
                 className="btn-primary group inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold text-white"
               >
@@ -32,7 +51,7 @@ export const Contact = () => {
                 <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
               </a>
               <a
-                href={`mailto:${CONTACT.email}?subject=Vrijblijvend%20informatie%20aanvragen`}
+                href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Vrijblijvend informatie aanvragen")}`}
                 data-testid="contact-cta-info"
                 className="btn-ghost inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold text-white"
               >
@@ -41,21 +60,30 @@ export const Contact = () => {
             </div>
 
             <div className="mt-10 grid gap-4 border-t border-[#334155] pt-8 sm:grid-cols-2">
-              <a
-                href={`mailto:${CONTACT.email}`}
+              <div
                 data-testid="contact-email"
-                className="flex items-center justify-center gap-3 rounded-xl border border-[#334155] bg-[#1E293B]/40 px-5 py-4 text-left transition-colors hover:border-[#60A5FA]/50"
+                className="flex items-center gap-3 rounded-xl border border-[#334155] bg-[#1E293B]/40 px-5 py-4 text-left"
               >
-                <span className="grid h-11 w-11 place-items-center rounded-lg bg-[#3B82F6]/15 text-[#60A5FA]">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#3B82F6]/15 text-[#60A5FA]">
                   <Mail size={20} />
                 </span>
-                <span>
+                <span className="min-w-0 flex-1">
                   <span className="block text-xs uppercase tracking-wider text-[#CBD5E1]/70">E-mail</span>
-                  <span className="block font-medium text-white">{CONTACT.email}</span>
+                  <a href={`mailto:${CONTACT.email}`} className="block truncate font-medium text-white hover:text-[#60A5FA] transition-colors">
+                    {CONTACT.email}
+                  </a>
                 </span>
-              </a>
-              <div className="flex items-center justify-center gap-3 rounded-xl border border-[#334155] bg-[#1E293B]/40 px-5 py-4 text-left">
-                <span className="grid h-11 w-11 place-items-center rounded-lg bg-[#3B82F6]/15 text-[#60A5FA]">
+                <button
+                  onClick={copyEmail}
+                  data-testid="contact-email-copy"
+                  aria-label="Kopieer e-mailadres"
+                  className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-[#334155] text-[#CBD5E1] transition-colors hover:border-[#60A5FA] hover:text-[#60A5FA]"
+                >
+                  {copied ? <Check size={16} className="text-[#60A5FA]" /> : <Copy size={16} />}
+                </button>
+              </div>
+              <div className="flex items-center gap-3 rounded-xl border border-[#334155] bg-[#1E293B]/40 px-5 py-4 text-left">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#3B82F6]/15 text-[#60A5FA]">
                   <MapPin size={20} />
                 </span>
                 <span>

@@ -1,24 +1,26 @@
-import { Star, Quote } from "lucide-react";
+import { Tag, UserRound, KeyRound, RefreshCw, ArrowRight } from "lucide-react";
 import { Reveal, SectionHeading } from "./shared";
 
-const REVIEWS = [
+const PROMISES = [
   {
-    name: "Lisa Bakker",
-    role: "Eigenaar, Beautysalon",
-    text: "Ik ben ontzettend blij met mijn nieuwe website. Het ziet er professioneel uit en ik krijg regelmatig complimenten van klanten. Alles verliep persoonlijk en snel.",
-    initials: "LB",
+    icon: Tag,
+    title: "Vaste prijs, geen verrassingen",
+    desc: "Je weet vooraf precies wat je betaalt: €499 excl. btw. Geen verborgen kosten of onverwachte facturen achteraf.",
   },
   {
-    name: "Mark de Vries",
-    role: "Eigenaar, Kapsalon",
-    text: "Precies wat ik zocht: een moderne, snelle website waar ik trots op ben. De samenwerking was fijn en ik ben nu volledig eigenaar van alles.",
-    initials: "MV",
+    icon: UserRound,
+    title: "Eén persoonlijk aanspreekpunt",
+    desc: "Je hebt van begin tot eind direct contact met mij. Geen accountmanagers of tussenpersonen.",
   },
   {
-    name: "Sophie Janssen",
-    role: "Ondernemer, Horeca",
-    text: "Van het eerste gesprek tot de oplevering top geregeld. De website straalt precies de kwaliteit uit die bij mijn zaak past. Absolute aanrader.",
-    initials: "SJ",
+    icon: KeyRound,
+    title: "100% jouw eigendom",
+    desc: "Website, domeinnaam en hosting staan op jouw naam. Je zit nergens aan vast en kunt altijd zelf kiezen.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Eén revisieronde inbegrepen",
+    desc: "We schaven de website samen bij tot alles naar wens is, voordat hij live gaat.",
   },
 ];
 
@@ -27,38 +29,44 @@ export const Reviews = () => {
     <section className="relative section-glow py-24 sm:py-32 bg-[#0F172A]">
       <div className="mx-auto max-w-7xl px-5 relative z-10">
         <SectionHeading
-          eyebrow="Reviews"
-          title="Wat ondernemers zeggen"
-          subtitle="Vertrouwen opgebouwd door persoonlijke aandacht en premium resultaten."
+          eyebrow="Mijn belofte"
+          title="Wat je van mij mag verwachten"
+          subtitle="Eerlijk, transparant en persoonlijk — van het eerste gesprek tot de oplevering."
         />
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-3">
-          {REVIEWS.map((r, i) => (
-            <Reveal key={r.name} delay={i * 0.08}>
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {PROMISES.map((p, i) => (
+            <Reveal key={p.title} delay={i * 0.08}>
               <div
-                data-testid={`review-card-${i}`}
-                className="card-surface flex h-full flex-col rounded-2xl p-8"
+                data-testid={`promise-card-${i}`}
+                className="card-surface flex h-full flex-col rounded-2xl p-7"
               >
-                <Quote size={32} className="text-[#3B82F6]/40" />
-                <div className="mt-4 flex gap-1">
-                  {[...Array(5)].map((_, s) => (
-                    <Star key={s} size={16} className="fill-[#60A5FA] text-[#60A5FA]" />
-                  ))}
+                <div className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/25 to-[#2563EB]/10 text-[#60A5FA] ring-1 ring-[#3B82F6]/30">
+                  <p.icon size={22} strokeWidth={1.8} />
                 </div>
-                <p className="mt-5 flex-1 text-[#CBD5E1] leading-relaxed">"{r.text}"</p>
-                <div className="mt-6 flex items-center gap-3 border-t border-[#334155] pt-5">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-gradient-to-br from-[#3B82F6] to-[#2563EB] text-sm font-bold text-white">
-                    {r.initials}
-                  </span>
-                  <div>
-                    <p className="font-semibold text-white">{r.name}</p>
-                    <p className="text-sm text-[#CBD5E1]">{r.role}</p>
-                  </div>
-                </div>
+                <h3 className="text-lg font-semibold text-white">{p.title}</h3>
+                <p className="mt-2.5 text-sm text-[#CBD5E1] leading-relaxed">{p.desc}</p>
               </div>
             </Reveal>
           ))}
         </div>
+
+        <Reveal delay={0.1}>
+          <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-5 rounded-2xl border border-[#334155] bg-[#1E293B]/40 p-8 text-center sm:flex-row sm:text-left">
+            <p className="flex-1 text-[#CBD5E1] leading-relaxed">
+              Scale Digital is een jong, gedreven bureau. Word een van mijn eerste klanten en
+              profiteer van extra persoonlijke aandacht en een scherpe vaste prijs.
+            </p>
+            <a
+              href="#contact"
+              data-testid="promise-cta"
+              className="btn-primary group inline-flex shrink-0 items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold text-white"
+            >
+              Neem contact op
+              <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

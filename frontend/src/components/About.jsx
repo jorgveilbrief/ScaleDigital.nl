@@ -22,6 +22,8 @@ export const About = () => {
                   src={IMAGES.about}
                   alt="Jorg Veilbrief — oprichter Scale Digital"
                   loading="lazy"
+                  width="900"
+                  height="1200"
                   className="w-full object-cover object-top aspect-[4/5]"
                 />
                 <div className="absolute inset-x-4 bottom-4 glass rounded-2xl px-5 py-4">

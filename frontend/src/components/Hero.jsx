@@ -20,7 +20,7 @@ export const Hero = () => {
               className="inline-flex items-center gap-2 rounded-full border border-[#334155] bg-[#0F172A]/60 px-4 py-1.5 text-sm text-[#CBD5E1]"
             >
               <span className="h-2 w-2 rounded-full bg-[#3B82F6] animate-pulse" />
-              Webdesignbureau voor NL &amp; BE
+              Complete website vanaf €499 — vast tarief
             </motion.div>
 
             <motion.h1
@@ -38,8 +38,8 @@ export const Hero = () => {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="mt-6 max-w-xl text-base text-[#CBD5E1] sm:text-lg leading-relaxed"
             >
-              Scale Digital ontwikkelt moderne, snelle en professionele websites voor
-              ondernemers in Nederland en België die online willen groeien.
+              Professionele websites voor kappers, salons, horeca en lokale ondernemers in
+              Nederland en België. Vaste prijs vanaf €499 — en 100% jouw eigendom.
             </motion.p>
 
             <motion.div
@@ -94,6 +94,8 @@ export const Hero = () => {
                 src={IMAGES.hero}
                 alt="Premium website mockup op laptop"
                 loading="eager"
+                width="1200"
+                height="805"
                 className="w-full rounded-2xl border border-[#334155] shadow-2xl shadow-blue-950/50"
               />
             </div>

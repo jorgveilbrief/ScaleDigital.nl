@@ -20,7 +20,7 @@ export const Hero = () => {
               className="inline-flex items-center gap-2 rounded-full border border-[#334155] bg-[#0F172A]/60 px-4 py-1.5 text-sm text-[#CBD5E1]"
             >
               <span className="h-2 w-2 rounded-full bg-[#3B82F6] animate-pulse" />
-              Complete website vanaf €499 — vast tarief
+              Complete website vanaf €499 — of volledig uit handen
             </motion.div>
 
             <motion.h1

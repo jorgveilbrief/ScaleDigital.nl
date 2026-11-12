@@ -53,7 +53,7 @@ export const Contact = () => {
               <a
                 href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Vrijblijvend informatie aanvragen")}`}
                 data-testid="contact-cta-info"
-                className="btn-ghost inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold text-white"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#60A5FA] hover:bg-white/10"
               >
                 Vraag vrijblijvend informatie aan
               </a>

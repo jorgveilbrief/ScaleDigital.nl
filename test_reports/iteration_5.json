@@ -1,0 +1,29 @@
+{
+  "summary": "Light-theme regression check for Scale Digital. Loaded site on desktop (1440px) and mobile (390px): background is white (rgb(255,255,255)), hero/navbar/services/why/packages/portfolio/about/promise/process/contact/footer all render. All expected data-testids present, pricing correct (€499, €100, €1.500 + €99 pill), all 6 local webp images load (naturalWidth>0 after lazy-load scroll), no horizontal overflow at 1440 or 390, no console errors, mobile menu toggle opens nav. Dark Ownership block and dark Contact CTA inner card render with intended dark gradient. One CRITICAL white-on-white readability bug found inside the dark Contact CTA card: the secondary ghost button 'Vraag vrijblijvend informatie aan' (data-testid=contact-cta-info) has .btn-ghost=white background and class 'text-white' → the button is completely invisible against the dark card (only the label is unreadable; button box is a white rectangle, see contact.jpeg). This appears to be a missed theme-conversion case: .btn-ghost helper was flipped to light (white bg + dark text) but this one usage lives on the dark surface and still has text-white on it.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Contact (dark inner CTA card)", "issue": "Secondary CTA button 'Vraag vrijblijvend informatie aan' is invisible: .btn-ghost now has white background (light theme) but the element still carries class 'text-white'; result is white text on white button on dark card. The button box itself also reads as a white rectangle against the dark card, breaking the dark-contrast design.", "selector": "[data-testid=\"contact-cta-info\"]", "priority": "HIGH"}
+    ],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Packages (Websitepakketten)", "issues": ["Info pills 'of €1.000 per jaar — je krijgt 2 maanden cadeau' and '+ €99 per maand voor hosting, onderhoud & SEO' use blue text (#2563EB) on a 10%-opacity blue background pill. On the white section this is readable but borderline; on the highlighted 'beheer' card where the pill sits over the solid blue card the contrast collapses (blue on blue). Consider darker text or a solid light pill background."]}
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Fix invisible 'Vraag vrijblijvend informatie aan' ghost button in Contact dark CTA card: either (a) give the inner CTA card its own scoped button variant (e.g. a dark-surface ghost: transparent bg + white border + white text), or (b) remove 'text-white' from contact-cta-info and let the light .btn-ghost (dark text on white) apply — but then the button will look light on a dark card; option (a) is the cleaner fix to preserve the dark-card design intent.",
+    "Review blue-tint info pills in Package component for contrast on the blue-accented 'beheer' card background."
+  ],
+  "critical_code_review_comments": [
+    "The .btn-ghost helper was globally re-themed to light (white bg + dark text) in src/index.css but call sites were not audited: any .btn-ghost that sits on a dark surface (Contact inner CTA card, potentially Ownership CTA) still carries text-white and becomes white-on-white. Add either a .btn-ghost--on-dark variant or audit all .btn-ghost usages inside dark sections.",
+    "Lazy-loaded images (portfolio-*, about) report naturalWidth=0 until scrolled into viewport. Works fine for users but any automated tests must scroll before asserting; consider adding fetchpriority='high' for about.webp if it is above-the-fold on some breakpoints."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "90%"},
+  "seed_data_creation": "none",
+  "retest_needed": true,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Theme conversion dark->light. Verified: body white, no overflow, no console errors, all testids present, prices correct, images load, mobile menu works, Ownership and Contact inner card are correctly dark. Only bug: contact-cta-info button is white-on-white inside dark card (btn-ghost + text-white mismatch). After fix, re-screenshot the contact section at 1440px and also check any other .btn-ghost usage inside a dark surface (Ownership block has a 'Neem contact op' btn-primary which looked fine).",
+  "rca of the issue": "Root cause: In the dark→light refactor, src/index.css redefined .btn-ghost with a light appearance (white/translucent bg + dark text). However, JSX call sites that previously overrode text color for a dark background still include the utility class 'text-white' on the element with data-testid='contact-cta-info'. Post-refactor the button now has: background white (from .btn-ghost) + color white (from 'text-white' utility) → fully invisible label on a near-white button surface, placed on the intentionally dark Contact CTA card. Reproduction: open site → scroll to Contact section → observe second button next to 'Plan een vrijblijvend gesprek'. Mitigation: either (1) introduce a new variant like .btn-ghost-on-dark { background: transparent; border: 1px solid rgba(255,255,255,.25); color: #fff } and apply it to buttons inside dark surfaces, or (2) remove .btn-ghost and text-white from contact-cta-info and use a bespoke class matching the dark-card design."
+}

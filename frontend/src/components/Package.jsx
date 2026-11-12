@@ -105,7 +105,7 @@ const Card = ({ p, delay }) => {
           <span className="pb-1.5 text-sm text-[#64748B]">{p.unit}</span>
         </div>
         {p.priceSecondary && (
-          <p className="mt-2 inline-flex w-fit items-center rounded-full bg-[#3B82F6]/10 px-3 py-1 text-xs font-medium text-[#2563EB]">
+          <p className="mt-2 inline-flex w-fit items-center rounded-full bg-[#DBEAFE] px-3 py-1 text-xs font-semibold text-[#1D4ED8]">
             {p.priceSecondary}
           </p>
         )}

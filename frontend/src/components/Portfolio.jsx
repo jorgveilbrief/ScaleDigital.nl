@@ -11,7 +11,7 @@ const PROJECTS = [
 
 export const Portfolio = () => {
   return (
-    <section id="portfolio" className="relative py-24 sm:py-32 bg-[#0F172A]">
+    <section id="portfolio" className="relative py-24 sm:py-32 bg-[#F8FAFC]">
       <div className="mx-auto max-w-7xl px-5">
         <SectionHeading
           eyebrow="Voorbeelddesigns"
@@ -24,7 +24,7 @@ export const Portfolio = () => {
             <Reveal key={p.tag} delay={i * 0.08}>
               <div
                 data-testid={`portfolio-card-${i}`}
-                className="group relative overflow-hidden rounded-2xl border border-[#334155] bg-[#1E293B] transition-all duration-500 hover:border-[#60A5FA]/60 hover:shadow-2xl hover:shadow-blue-950/40"
+                className="group relative overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all duration-500 hover:border-[#BFDBFE] hover:shadow-[0_28px_60px_-28px_rgba(37,99,235,0.3)]"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img
@@ -35,16 +35,15 @@ export const Portfolio = () => {
                     height="900"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#020817] via-[#020817]/20 to-transparent opacity-80" />
                 </div>
                 <div className="flex items-end justify-between gap-4 p-6">
                   <div>
-                    <span className="text-xs font-semibold uppercase tracking-wider text-[#60A5FA]">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
                       {p.tag}
                     </span>
-                    <p className="mt-2 text-base text-[#CBD5E1]">{p.desc}</p>
+                    <p className="mt-2 text-base text-[#475569]">{p.desc}</p>
                   </div>
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#334155] text-white transition-all duration-300 group-hover:bg-[#3B82F6] group-hover:border-[#3B82F6]">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[#E2E8F0] text-[#0F172A] transition-all duration-300 group-hover:bg-[#3B82F6] group-hover:border-[#3B82F6] group-hover:text-white">
                     <ArrowUpRight size={20} />
                   </span>
                 </div>

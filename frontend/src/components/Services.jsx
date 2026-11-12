@@ -31,7 +31,7 @@ const SERVICES = [
 
 export const Services = () => {
   return (
-    <section id="diensten" className="relative py-24 sm:py-32 bg-[#0F172A]">
+    <section id="diensten" className="relative py-24 sm:py-32 bg-[#F8FAFC]">
       <div className="mx-auto max-w-7xl px-5">
         <SectionHeading
           eyebrow="Diensten"
@@ -46,11 +46,11 @@ export const Services = () => {
                 data-testid={`service-card-${i}`}
                 className="card-surface group h-full rounded-2xl p-8"
               >
-                <div className="mb-6 grid h-14 w-14 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/25 to-[#2563EB]/10 text-[#60A5FA] ring-1 ring-[#3B82F6]/30 transition-transform group-hover:scale-110">
+                <div className="mb-6 grid h-14 w-14 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/15 to-[#2563EB]/5 text-[#2563EB] ring-1 ring-[#3B82F6]/20 transition-transform group-hover:scale-110">
                   <s.icon size={26} strokeWidth={1.8} />
                 </div>
-                <h3 className="text-xl font-semibold text-white">{s.title}</h3>
-                <p className="mt-3 text-[#CBD5E1] leading-relaxed">{s.desc}</p>
+                <h3 className="text-xl font-semibold text-[#0F172A]">{s.title}</h3>
+                <p className="mt-3 text-[#475569] leading-relaxed">{s.desc}</p>
               </div>
             </Reveal>
           ))}

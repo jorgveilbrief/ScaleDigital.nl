@@ -83,7 +83,7 @@ const Card = ({ p, delay }) => {
         data-testid={`package-${p.id}`}
         className={`relative flex h-full flex-col rounded-3xl p-8 sm:p-9 ${
           p.highlight
-            ? "border-2 border-[#3B82F6] bg-gradient-to-b from-[#1E293B] to-[#0F172A] glow-primary"
+            ? "border-2 border-[#3B82F6] bg-gradient-to-b from-white to-[#EFF6FF] glow-primary"
             : "card-surface"
         }`}
       >
@@ -94,22 +94,22 @@ const Card = ({ p, delay }) => {
         )}
 
         <div className="flex items-center gap-3">
-          <span className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/25 to-[#2563EB]/10 text-[#60A5FA] ring-1 ring-[#3B82F6]/30">
+          <span className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/15 to-[#2563EB]/5 text-[#2563EB] ring-1 ring-[#3B82F6]/20">
             <Icon size={22} strokeWidth={1.8} />
           </span>
-          <h3 className="text-xl font-semibold text-white">{p.name}</h3>
+          <h3 className="text-xl font-semibold text-[#0F172A]">{p.name}</h3>
         </div>
 
         <div className="mt-6 flex items-end gap-2">
-          <span className="text-4xl font-bold text-white sm:text-5xl">{p.price}</span>
-          <span className="pb-1.5 text-sm text-[#CBD5E1]">{p.unit}</span>
+          <span className="text-4xl font-bold text-[#0F172A] sm:text-5xl">{p.price}</span>
+          <span className="pb-1.5 text-sm text-[#64748B]">{p.unit}</span>
         </div>
         {p.priceSecondary && (
-          <p className="mt-2 inline-flex w-fit items-center rounded-full bg-[#3B82F6]/15 px-3 py-1 text-xs font-medium text-[#60A5FA]">
+          <p className="mt-2 inline-flex w-fit items-center rounded-full bg-[#3B82F6]/10 px-3 py-1 text-xs font-medium text-[#2563EB]">
             {p.priceSecondary}
           </p>
         )}
-        <p className="mt-4 text-[#CBD5E1] leading-relaxed">{p.tagline}</p>
+        <p className="mt-4 text-[#475569] leading-relaxed">{p.tagline}</p>
 
         <ul className="mt-7 space-y-3.5">
           {p.features.map((f, i) => (
@@ -119,13 +119,9 @@ const Card = ({ p, delay }) => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.35, delay: i * 0.03 }}
-              className="flex items-start gap-3 text-sm text-[#CBD5E1]"
+              className="flex items-start gap-3 text-sm text-[#475569]"
             >
-              <span
-                className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full ${
-                  p.highlight ? "bg-[#3B82F6] text-white" : "bg-[#3B82F6]/20 text-[#60A5FA]"
-                }`}
-              >
+              <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#3B82F6]/15 text-[#2563EB]">
                 <Check size={13} strokeWidth={3} />
               </span>
               <span className="leading-snug">{f}</span>
@@ -138,14 +134,14 @@ const Card = ({ p, delay }) => {
             href="#contact"
             data-testid={`package-cta-${p.id}`}
             className={`group inline-flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold transition-transform hover:-translate-y-0.5 ${
-              p.highlight ? "btn-primary text-white" : "btn-ghost text-white"
+              p.highlight ? "btn-primary text-white" : "btn-ghost"
             }`}
           >
             {p.cta}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
           </a>
-          <p className="mt-4 text-center text-xs text-[#CBD5E1]/60">{p.term}</p>
-          <p className="mt-1 text-center text-xs font-medium text-[#CBD5E1]/80">{p.foot}</p>
+          <p className="mt-4 text-center text-xs text-[#94A3B8]">{p.term}</p>
+          <p className="mt-1 text-center text-xs font-medium text-[#475569]">{p.foot}</p>
         </div>
       </div>
     </Reveal>
@@ -154,8 +150,8 @@ const Card = ({ p, delay }) => {
 
 export const Package = () => {
   return (
-    <section id="pakket" className="relative py-24 sm:py-32 bg-[#0F172A] overflow-hidden">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[700px] rounded-full bg-[#3B82F6]/12 blur-[130px]" />
+    <section id="pakket" className="relative py-24 sm:py-32 bg-[#F8FAFC] overflow-hidden">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[700px] rounded-full bg-[#3B82F6]/8 blur-[130px]" />
       <div className="mx-auto max-w-6xl px-5 relative z-10">
         <SectionHeading
           eyebrow="Websitepakketten"
@@ -170,7 +166,7 @@ export const Package = () => {
         </div>
 
         <Reveal delay={0.2}>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-sm text-[#CBD5E1]">
+          <p className="mx-auto mt-10 max-w-2xl text-center text-sm text-[#475569]">
             Twijfel je welk pakket het beste bij jouw bedrijf past? Plan een vrijblijvend gesprek —
             ik denk graag met je mee.
           </p>

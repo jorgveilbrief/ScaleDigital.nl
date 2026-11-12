@@ -26,7 +26,7 @@ const PROMISES = [
 
 export const Reviews = () => {
   return (
-    <section className="relative section-glow py-24 sm:py-32 bg-[#0F172A]">
+    <section className="relative section-glow py-24 sm:py-32 bg-[#F8FAFC]">
       <div className="mx-auto max-w-7xl px-5 relative z-10">
         <SectionHeading
           eyebrow="Mijn belofte"
@@ -41,19 +41,19 @@ export const Reviews = () => {
                 data-testid={`promise-card-${i}`}
                 className="card-surface flex h-full flex-col rounded-2xl p-7"
               >
-                <div className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/25 to-[#2563EB]/10 text-[#60A5FA] ring-1 ring-[#3B82F6]/30">
+                <div className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6]/15 to-[#2563EB]/5 text-[#2563EB] ring-1 ring-[#3B82F6]/20">
                   <p.icon size={22} strokeWidth={1.8} />
                 </div>
-                <h3 className="text-lg font-semibold text-white">{p.title}</h3>
-                <p className="mt-2.5 text-sm text-[#CBD5E1] leading-relaxed">{p.desc}</p>
+                <h3 className="text-lg font-semibold text-[#0F172A]">{p.title}</h3>
+                <p className="mt-2.5 text-sm text-[#475569] leading-relaxed">{p.desc}</p>
               </div>
             </Reveal>
           ))}
         </div>
 
         <Reveal delay={0.1}>
-          <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-5 rounded-2xl border border-[#334155] bg-[#1E293B]/40 p-8 text-center sm:flex-row sm:text-left">
-            <p className="flex-1 text-[#CBD5E1] leading-relaxed">
+          <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-5 rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-[0_1px_2px_rgba(15,23,42,0.04)] sm:flex-row sm:text-left">
+            <p className="flex-1 text-[#475569] leading-relaxed">
               Scale Digital is een jong, gedreven bureau. Word een van mijn eerste klanten en
               profiteer van extra persoonlijke aandacht en een scherpe vaste prijs.
             </p>

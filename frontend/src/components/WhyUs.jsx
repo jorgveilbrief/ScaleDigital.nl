@@ -12,7 +12,7 @@ const REASONS = [
 
 export const WhyUs = () => {
   return (
-    <section className="relative section-glow py-24 sm:py-32">
+    <section className="relative section-glow py-24 sm:py-32 bg-white">
       <div className="mx-auto max-w-7xl px-5 relative z-10">
         <SectionHeading
           eyebrow="Waarom Scale Digital?"
@@ -25,14 +25,14 @@ export const WhyUs = () => {
             <Reveal key={r.title} delay={i * 0.06}>
               <div
                 data-testid={`why-card-${i}`}
-                className="flex h-full items-start gap-4 rounded-2xl border border-[#334155] bg-[#1E293B]/40 p-6 transition-colors hover:border-[#60A5FA]/50"
+                className="flex h-full items-start gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-colors hover:border-[#BFDBFE]"
               >
-                <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#3B82F6]/15 text-[#60A5FA]">
+                <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#3B82F6]/10 text-[#2563EB]">
                   <r.icon size={22} strokeWidth={1.8} />
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-white">{r.title}</h3>
-                  <p className="mt-1.5 text-sm text-[#CBD5E1] leading-relaxed">{r.desc}</p>
+                  <h3 className="text-lg font-semibold text-[#0F172A]">{r.title}</h3>
+                  <p className="mt-1.5 text-sm text-[#475569] leading-relaxed">{r.desc}</p>
                 </div>
               </div>
             </Reveal>

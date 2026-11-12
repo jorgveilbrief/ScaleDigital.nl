@@ -26,15 +26,15 @@ export const Navbar = () => {
       <div className="mx-auto max-w-7xl px-5">
         <div
           className={`flex items-center justify-between rounded-2xl px-5 py-3 transition-all duration-300 ${
-            scrolled ? "glass shadow-lg" : "bg-transparent"
+            scrolled ? "glass shadow-[0_8px_30px_-12px_rgba(15,23,42,0.15)]" : "bg-transparent"
           }`}
         >
           <a href="#home" data-testid="logo" className="flex items-center gap-2.5 group">
             <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#3B82F6] to-[#2563EB] text-white font-bold text-lg shadow-lg shadow-blue-500/30 transition-transform group-hover:scale-105">
               S
             </span>
-            <span className="text-lg font-bold tracking-tight text-white">
-              Scale <span className="text-[#60A5FA]">Digital</span>
+            <span className="text-lg font-bold tracking-tight text-[#0F172A]">
+              Scale <span className="text-[#2563EB]">Digital</span>
             </span>
           </a>
 
@@ -44,7 +44,7 @@ export const Navbar = () => {
                 key={l.href}
                 href={l.href}
                 data-testid={`nav-${l.label.toLowerCase().replace(/\s/g, "-")}`}
-                className="px-4 py-2 text-sm font-medium text-[#CBD5E1] rounded-lg hover:text-white hover:bg-white/5 transition-colors"
+                className="px-4 py-2 text-sm font-medium text-[#475569] rounded-lg hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors"
               >
                 {l.label}
               </a>
@@ -64,7 +64,7 @@ export const Navbar = () => {
           <button
             data-testid="mobile-menu-toggle"
             onClick={() => setOpen((o) => !o)}
-            className="lg:hidden grid h-10 w-10 place-items-center rounded-xl border border-[#334155] text-white"
+            className="lg:hidden grid h-10 w-10 place-items-center rounded-xl border border-[#E2E8F0] bg-white text-[#0F172A]"
             aria-label="Menu"
           >
             {open ? <X size={20} /> : <Menu size={20} />}
@@ -78,14 +78,14 @@ export const Navbar = () => {
               animate={{ opacity: 1, y: 0, height: "auto" }}
               exit={{ opacity: 0, y: -10, height: 0 }}
               transition={{ duration: 0.3 }}
-              className="lg:hidden mt-2 glass rounded-2xl p-4 overflow-hidden"
+              className="lg:hidden mt-2 glass rounded-2xl p-4 overflow-hidden shadow-[0_8px_30px_-12px_rgba(15,23,42,0.15)]"
             >
               {NAV_LINKS.map((l) => (
                 <a
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="block px-4 py-3 text-[#CBD5E1] hover:text-white rounded-lg hover:bg-white/5"
+                  className="block px-4 py-3 text-[#475569] hover:text-[#0F172A] rounded-lg hover:bg-[#F1F5F9]"
                 >
                   {l.label}
                 </a>

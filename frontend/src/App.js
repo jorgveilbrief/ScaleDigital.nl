@@ -14,7 +14,7 @@ import { Footer } from "@/components/Footer";
 
 function App() {
   return (
-    <div className="App bg-[#020817]">
+    <div className="App bg-white">
       <Navbar />
       <main>
         <Hero />

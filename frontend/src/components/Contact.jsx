@@ -23,7 +23,7 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative py-24 sm:py-32 bg-[#0F172A] overflow-hidden">
+    <section id="contact" className="relative py-24 sm:py-32 bg-[#F8FAFC] overflow-hidden">
       <div className="absolute -top-20 left-1/2 -translate-x-1/2 h-[400px] w-[700px] rounded-full bg-[#3B82F6]/15 blur-[130px]" />
       <div className="mx-auto max-w-5xl px-5 relative z-10">
         <Reveal>

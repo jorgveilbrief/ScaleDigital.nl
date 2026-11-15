@@ -20,7 +20,7 @@ export const Hero = () => {
               className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-white px-4 py-1.5 text-sm text-[#475569] shadow-sm"
             >
               <span className="h-2 w-2 rounded-full bg-[#3B82F6] animate-pulse" />
-              Complete website vanaf €499 — of volledig uit handen
+              Complete website vanaf €499 — 100% jouw eigendom
             </motion.div>
 
             <motion.h1
@@ -61,7 +61,7 @@ export const Hero = () => {
                 data-testid="hero-cta-secondary"
                 className="btn-ghost inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold"
               >
-                Bekijk de pakketten
+                Bekijk het pakket
               </a>
             </motion.div>
 

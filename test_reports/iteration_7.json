@@ -1,0 +1,33 @@
+{
+  "summary": "Frontend-only verification of Scale Digital single-package revert. The #pakket section now renders exactly one two-panel card (blue gradient accent + white details) with all required copy. Hero badge and secondary CTA updated correctly. No console errors, no horizontal overflow at 1440px or 390px (panels stack on mobile). CTA navigates to #contact.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "verifications": {
+    "hero_badge": "Complete website vanaf €499 — 100% jouw eigendom ✓",
+    "hero_secondary_cta": "Bekijk het pakket ✓",
+    "pakket_heading": "Eén helder pakket. Geen verrassingen. ✓",
+    "single_card": "package-zelf count=1, package-cta count=1 ✓",
+    "all_required_copy_found": true,
+    "checklist_items": 12,
+    "cta_href": "#contact ✓ (navigation verified)",
+    "slogan_present": "Jouw website. Jouw eigendom. Jouw vrijheid. ✓",
+    "info_box": "Ook na oplevering kun je bij ons terecht ✓",
+    "transip_note": "Hosting bij TransIP: circa €10–€15 per maand ✓",
+    "horizontal_overflow_1440": false,
+    "horizontal_overflow_390": false,
+    "console_errors": []
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "100%"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Pricing section is a single package 'Zelf in Beheer' with testids package-cta and package-zelf. Hero badge/secondary CTA already updated. All copy verified at 1440px and 390px."
+}

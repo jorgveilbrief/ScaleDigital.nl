@@ -1,77 +1,91 @@
 import { motion } from "framer-motion";
-import { Check, ArrowRight, KeyRound, Sparkles, ShoppingBag } from "lucide-react";
+import { Check, ArrowRight, KeyRound, Server, Sparkles } from "lucide-react";
 import { Reveal, SectionHeading } from "./shared";
 
 const PACKAGES = [
   {
     id: "zelf",
     icon: KeyRound,
-    name: "Zelf in beheer",
+    name: "Zelf in Beheer",
     highlight: false,
     price: "€499",
     unit: "eenmalig · excl. btw",
     priceSecondary: null,
-    tagline: "De complete website — in één keer afgerekend en voor altijd 100% van jou.",
+    lead: "Jouw professionele website, volledig in eigen beheer.",
+    desc: "Een moderne website op maat, zonder verplichte abonnementen. Wij regelen de volledige technische installatie en hosting voor je. Na oplevering krijg jij alle inloggegevens en heb je zelf de volledige controle.",
     features: [
       "Professioneel maatwerk ontwerp dat past bij jouw bedrijf",
       "Moderne, snelle website met premium uitstraling",
-      "Volledig responsive voor mobiel, tablet en desktop",
+      "Volledig geschikt voor mobiel, tablet en desktop",
       "SEO-vriendelijke opbouw voor betere vindbaarheid",
-      "Koppeling van jouw domeinnaam + SSL-certificaat",
+      "Volledige installatie en inrichting van jouw hosting bij TransIP",
+      "Koppeling van jouw domeinnaam",
       "Eén revisieronde om alles naar wens af te ronden",
-      "100% jouw eigendom: website, domein én hosting op jouw naam",
-      "Je host zelf bij TransIP: ± €10–€15 p/m, rechtstreeks aan TransIP",
+      "Website volledig gebruiksklaar opgeleverd",
+      "Alle inloggegevens van jouw website, domein en hosting",
+      "Zelf je website offline halen, hosting wijzigen of opzeggen",
+      "Persoonlijk contact via WhatsApp tijdens de ontwikkeling",
+      "100% jouw eigendom",
     ],
-    cta: "Plan een vrijblijvend gesprek",
-    term: "Eenmalig bedrag. Hosting betaal je rechtstreeks aan TransIP.",
-    foot: "Ideaal als je volledige vrijheid en eigendom wilt.",
+    note: "Hosting bij TransIP: circa €10–€15 per maand, rechtstreeks aan TransIP.",
+    cta: "Plan een vrijblijvend telefonisch gesprek",
+    term: "Wij regelen alles voor je. Na oplevering heb jij de volledige controle, zonder verplichte maandelijkse kosten bij Scale Digital.",
+    foot: "Ideaal als je volledige vrijheid en controle wilt.",
   },
   {
-    id: "beheer",
-    icon: Sparkles,
-    name: "Volledig uit handen",
+    id: "hosting",
+    icon: Server,
+    name: "Website + Hosting",
     highlight: true,
-    badge: "Meest zorgeloos",
-    price: "€100",
-    unit: "per maand · excl. btw",
-    priceSecondary: "of €1.000 per jaar — je krijgt 2 maanden cadeau",
-    tagline: "Wij regelen alles van A tot Z. Jij focust op ondernemen, wij op je website.",
+    badge: "Meest gekozen",
+    price: "€499",
+    unit: "eenmalig · excl. btw",
+    priceSecondary: "+ €20 per maand · excl. btw",
+    lead: "Jouw eigen website, wij regelen de techniek.",
+    desc: "Je koopt jouw professionele website eenmalig. Wij verzorgen de hosting, het technische onderhoud en de beveiliging. Jij hoeft je nergens druk om te maken, terwijl jouw website volledig van jou blijft.",
     features: [
-      "Jouw website volledig op maat — géén opstartkosten",
-      "Hosting, domein en SSL volledig geregeld",
-      "Onbeperkt aanpassingen en nieuwe content wanneer je wilt",
-      "Volledig onderhoud, updates en beveiliging",
-      "Dagelijkse back-ups — je raakt nooit iets kwijt",
-      "24/7 bereikbaar met een vast persoonlijk aanspreekpunt",
-      "Altijd een snelle, veilige en actuele website",
-      "Wij lossen problemen op vóór jij er last van hebt",
+      "Professioneel maatwerk ontwerp dat past bij jouw bedrijf",
+      "Moderne, snelle website met premium uitstraling",
+      "Volledig geschikt voor mobiel, tablet en desktop",
+      "SEO-vriendelijke opbouw voor betere vindbaarheid",
+      "Eén revisieronde om alles naar wens af te ronden",
+      "Hosting en domeinnaam inbegrepen",
+      "Volledige technische installatie en inrichting",
+      "Technisch onderhoud en beveiligingsupdates",
+      "Persoonlijke ondersteuning via WhatsApp",
+      "Website volledig gebruiksklaar opgeleverd",
     ],
-    cta: "Plan een vrijblijvend gesprek",
-    term: "Minimale looptijd 12 maanden, daarna maandelijks opzegbaar.",
-    foot: "Ideaal als je nergens naar om wilt kijken.",
+    note: "Kleine tekstwijzigingen, extra pagina's en nieuwe functionaliteiten zijn mogelijk tegen meerprijs.",
+    cta: "Plan een vrijblijvend telefonisch gesprek",
+    term: "€499 eenmalig voor jouw website, daarna €20 per maand voor hosting en technisch onderhoud.",
+    foot: "Ideaal als je eigenaar wilt blijven, maar de techniek liever uit handen geeft.",
   },
   {
-    id: "webshop",
-    icon: ShoppingBag,
-    name: "Complete webshop",
+    id: "uithanden",
+    icon: Sparkles,
+    name: "Volledig Uit Handen",
     highlight: false,
-    price: "€1.500",
-    unit: "eenmalig · excl. btw",
-    priceSecondary: "+ €99 per maand voor hosting, onderhoud & SEO",
-    tagline: "Een professionele webshop waarmee je direct online verkoopt — en zelf eenvoudig je producten beheert.",
+    price: "€100",
+    unit: "/ maand · excl. btw",
+    priceSecondary: "Of €1.000 per jaar — 2 maanden cadeau",
+    lead: "Jouw complete website, zonder grote eenmalige investering.",
+    desc: "Wij regelen jouw website van A tot Z. Van professioneel ontwerp tot hosting, onderhoud en kleine aanpassingen. Jij focust op ondernemen, wij zorgen dat jouw website professioneel en up-to-date blijft.",
     features: [
-      "Volledige webshop op maat met premium uitstraling",
-      "Gebruiksvriendelijk beheerpaneel: zelf producten, prijzen en foto's toevoegen",
-      "Voorraad, categorieën en bestellingen overzichtelijk beheren",
-      "Veilige online betalingen via een betrouwbare koppeling",
-      "Volledig responsive — verkoopt op mobiel, tablet en desktop",
-      "Doorlopende SEO-optimalisatie zodat klanten jouw producten blijven vinden",
-      "Hosting, domein, SSL en dagelijkse back-ups volledig geregeld",
-      "Onderhoud, updates en beveiliging volledig door ons verzorgd",
+      "Professionele website op maat (tot 5 pagina's, extra mogelijk tegen meerprijs)",
+      "Geen opstartkosten",
+      "Moderne, snelle website met premium uitstraling",
+      "Volledig geschikt voor mobiel, tablet en desktop",
+      "SEO-vriendelijke opbouw voor betere vindbaarheid",
+      "Hosting en domeinnaam inbegrepen",
+      "Onderhoud, updates en beveiliging",
+      "Maandelijks kleine aanpassingen aan teksten en afbeeldingen",
+      "Persoonlijke WhatsApp-ondersteuning — direct contact met je vaste aanspreekpunt",
+      "Minimale looptijd: 12 maanden",
     ],
-    cta: "Plan een vrijblijvend gesprek",
-    term: "€1.500 eenmalig voor de bouw, daarna €99 p/m. Hosting uitsluitend bij ons.",
-    foot: "Ideaal als je producten online wilt verkopen.",
+    note: "Grote wijzigingen, extra pagina's en nieuwe functionaliteiten zijn mogelijk tegen meerprijs.",
+    cta: "Plan een vrijblijvend telefonisch gesprek",
+    term: "Geen opstartkosten. Eén vast bedrag voor jouw website, hosting en onderhoud.",
+    foot: "Ideaal als je volledig ontzorgd wilt worden.",
   },
 ];
 
@@ -109,9 +123,12 @@ const Card = ({ p, delay }) => {
             {p.priceSecondary}
           </p>
         )}
-        <p className="mt-4 text-[#475569] leading-relaxed">{p.tagline}</p>
 
-        <ul className="mt-7 space-y-3.5">
+        <p className="mt-4 font-semibold text-[#0F172A] leading-snug">{p.lead}</p>
+        <p className="mt-2 text-sm text-[#475569] leading-relaxed">{p.desc}</p>
+
+        <p className="mt-6 text-sm font-semibold text-[#0F172A]">Wat is inbegrepen?</p>
+        <ul className="mt-4 space-y-3">
           {p.features.map((f, i) => (
             <motion.li
               key={f}
@@ -129,7 +146,13 @@ const Card = ({ p, delay }) => {
           ))}
         </ul>
 
-        <div className="mt-8 pt-2">
+        {p.note && (
+          <p className="mt-5 rounded-lg bg-[#F1F5F9] px-4 py-3 text-xs italic text-[#64748B] leading-relaxed">
+            {p.note}
+          </p>
+        )}
+
+        <div className="mt-auto pt-7">
           <a
             href="#contact"
             data-testid={`package-cta-${p.id}`}
@@ -138,10 +161,10 @@ const Card = ({ p, delay }) => {
             }`}
           >
             {p.cta}
-            <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+            <ArrowRight size={18} className="shrink-0 transition-transform group-hover:translate-x-1" />
           </a>
-          <p className="mt-4 text-center text-xs text-[#94A3B8]">{p.term}</p>
-          <p className="mt-1 text-center text-xs font-medium text-[#475569]">{p.foot}</p>
+          <p className="mt-4 text-center text-xs text-[#64748B] leading-relaxed">{p.term}</p>
+          <p className="mt-2 text-center text-xs font-semibold text-[#2563EB]">{p.foot}</p>
         </div>
       </div>
     </Reveal>
@@ -156,7 +179,7 @@ export const Package = () => {
         <SectionHeading
           eyebrow="Websitepakketten"
           title="Kies het pakket dat bij je past."
-          subtitle="Van een eenvoudige website tot een complete webshop — altijd volledig transparant, zonder verborgen kosten."
+          subtitle="Van volledige vrijheid tot volledig ontzorgd — altijd transparant, zonder verborgen kosten."
         />
 
         <div className="mt-16 grid gap-6 lg:grid-cols-3 lg:items-stretch">

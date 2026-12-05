@@ -19,5 +19,5 @@ export const NAV_LINKS = [
 
 export const CONTACT = {
   email: "scaledigitalnl@outlook.com",
-  location: "Rijpwetering, Nederland",
+  location: "Leiderdorp, Nederland",
 };

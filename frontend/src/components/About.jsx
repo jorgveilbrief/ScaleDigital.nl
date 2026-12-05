@@ -3,7 +3,7 @@ import { Reveal } from "./shared";
 import { IMAGES } from "../data/content";
 
 const PARAS = [
-  "Mijn naam is Jorg Veilbrief, ik ben 24 jaar en woon in Rijpwetering. Vanuit mijn passie voor technologie en design ben ik Scale Digital gestart. Ik geloof dat iedere ondernemer een professionele website verdient die vertrouwen uitstraalt en helpt om online te groeien.",
+  "Mijn naam is Jorg Veilbrief, ik ben 25 jaar en woon in Leiderdorp. Vanuit mijn passie voor technologie en design ben ik Scale Digital gestart. Ik geloof dat iedere ondernemer een professionele website verdient die vertrouwen uitstraalt en helpt om online te groeien.",
   "Ik ben gediplomeerd Software Developer en werk daarnaast als ICT-medewerker. Door deze combinatie van technische kennis en praktijkervaring bouw ik websites die niet alleen modern en professioneel ogen, maar ook snel, veilig en gebruiksvriendelijk zijn.",
   "Persoonlijk contact staat bij mij centraal. Ik neem de tijd om jouw onderneming en wensen te leren kennen, zodat we samen een website ontwikkelen die perfect aansluit bij jouw bedrijf en doelgroep.",
   "Mijn doel is niet alleen om een mooie website op te leveren, maar om ondernemers te helpen groeien met een sterke online uitstraling. Daarom lever ik iedere website volledig op naam van de klant op, zodat jij altijd 100% eigenaar bent van jouw website, domeinnaam en hosting.",
@@ -29,8 +29,8 @@ export const About = () => {
                 <div className="absolute inset-x-4 bottom-4 glass rounded-2xl px-5 py-4">
                   <p className="text-lg font-semibold text-[#0F172A]">Jorg Veilbrief</p>
                   <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-[#475569]">
-                    <span className="flex items-center gap-1.5"><Cake size={14} /> 24 jaar</span>
-                    <span className="flex items-center gap-1.5"><MapPin size={14} /> Rijpwetering</span>
+                    <span className="flex items-center gap-1.5"><Cake size={14} /> 25 jaar</span>
+                    <span className="flex items-center gap-1.5"><MapPin size={14} /> Leiderdorp</span>
                   </div>
                 </div>
               </div>

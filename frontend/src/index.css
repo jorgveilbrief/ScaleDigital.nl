@@ -79,7 +79,6 @@ body {
     box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.18), 0 28px 64px -24px rgba(59, 130, 246, 0.4);
   }
 
-  /* gradient for headings on LIGHT backgrounds */
   .text-gradient {
     background: linear-gradient(115deg, #0F172A 0%, #2563EB 95%);
     -webkit-background-clip: text;
@@ -87,7 +86,6 @@ body {
     -webkit-text-fill-color: transparent;
   }
 
-  /* gradient for headings on DARK blocks */
   .text-gradient-light {
     background: linear-gradient(120deg, #ffffff 0%, #93c5fd 55%, #3B82F6 100%);
     -webkit-background-clip: text;

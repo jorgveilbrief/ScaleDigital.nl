@@ -1,6 +1,6 @@
 export const IMAGES = {
   hero: "images/hero.webp",
-  about: "images/about.webp",
+  about: "images/jorg.webp",
   portfolio: {
     corporate: "images/portfolio-corporate.webp",
     salon: "images/portfolio-salon.webp",

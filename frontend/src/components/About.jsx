@@ -17,14 +17,14 @@ export const About = () => {
           <Reveal className="lg:col-span-2">
             <div className="relative">
               <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-[#3B82F6]/15 to-transparent blur-2xl" />
-              <div className="relative overflow-hidden rounded-3xl border border-[#E2E8F0] shadow-[0_30px_70px_-35px_rgba(15,23,42,0.35)]">
+              <div className="relative overflow-hidden rounded-3xl border border-[#E2E8F0] bg-gradient-to-b from-[#EFF6FF] to-[#DBEAFE] aspect-[4/5] shadow-[0_30px_70px_-35px_rgba(15,23,42,0.35)]">
                 <img
                   src={IMAGES.about}
                   alt="Jorg Veilbrief — oprichter Scale Digital"
                   loading="lazy"
-                  width="900"
-                  height="1200"
-                  className="w-full object-cover object-top aspect-[4/5]"
+                  width="820"
+                  height="1227"
+                  className="absolute inset-0 h-full w-full object-contain object-bottom"
                 />
                 <div className="absolute inset-x-4 bottom-4 glass rounded-2xl px-5 py-4">
                   <p className="text-lg font-semibold text-[#0F172A]">Jorg Veilbrief</p>

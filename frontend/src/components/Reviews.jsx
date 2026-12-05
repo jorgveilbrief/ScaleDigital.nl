@@ -54,8 +54,9 @@ export const Reviews = () => {
         <Reveal delay={0.1}>
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-5 rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-[0_1px_2px_rgba(15,23,42,0.04)] sm:flex-row sm:text-left">
             <p className="flex-1 text-[#475569] leading-relaxed">
-              Scale Digital is een jong, gedreven bureau. Word een van mijn eerste klanten en
-              profiteer van extra persoonlijke aandacht en een scherpe vaste prijs.
+              Bij Scale Digital werk je rechtstreeks met mij, Jorg — geen groot bureau, maar
+              persoonlijke aandacht van begin tot eind. Word een van mijn eerste klanten en
+              profiteer van extra betrokkenheid en een scherpe vaste prijs.
             </p>
             <a
               href="#contact"
